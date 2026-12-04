@@ -45,20 +45,20 @@ CP352005_68XXXXXXX-X/
 ### 1. การบ้าน (Assignments)
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS01** | W01-ASS01 · Personal Essay | PDF | 🟢 Completed | [อ่านเรียงความ](ASSIGNMENTS/ASS01/ASS01_683380070-4.pdf) |
+| **ASS02** | W01-ASS02 · Sample Topology & Observations | PDF, PKT | 🟢 Completed | [รายงาน](ASSIGNMENTS/ASS02/ASS02_683380070-4.pdf) · [Packet Tracer](ASSIGNMENTS/ASS02/ASS02_683380070-4.pkt) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1 · Complete Lab-Focused Teaching Package | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab01/Lab01_683380070-4.pdf) · [Packet Tracer](LABORATORY/Lab01/Lab01_683380070-4.pkt) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | - |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
 | :---: | :--- | :---: | :---: | :---: |
-| 1 | CCNA: Introduction to Networks | Cisco Networking Academy | 🟡 In Progress | [ดูใบประกาศ](CERTIFICATE/) |
+| 1 | CCNA: Introduction to Networks | Cisco Networking Academy | 🟡 In Progress | ยังไม่มีไฟล์ใบประกาศ |
 
 *หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
 
