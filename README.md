@@ -32,6 +32,9 @@ CP352005_683380070-4_Section1/
 │   └── Lab01/
 │       ├── Lab01_683380070-4.pdf
 │       └── Lab01_683380070-4.pkt
+│   └── Lab02/
+│       ├── Lab02_683380070-4.pdf
+│       └── Lab02_683380070-4.pkt
 └── README.md
 ```
 
@@ -55,7 +58,7 @@ CP352005_683380070-4_Section1/
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Complete Lab-Focused Teaching Package | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab01/Lab01_683380070-4.pdf) · [Packet Tracer](LABORATORY/Lab01/Lab01_683380070-4.pkt) |
-| **LAB02** | Lab 2: Secure & Scalable VLAN Design | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab02/Lab%202%20_%20Secure%20%26%20Scalable%20VLAN%20Design.pdf) · [Packet Tracer](LABORATORY/Lab02/Lab2_VLAN_Design.pkt) |
+| **LAB02** | Lab 2: Secure & Scalable VLAN Design | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab02/Lab02_683380070-4.pdf) · [Packet Tracer](LABORATORY/Lab02/Lab02_683380070-4.pkt) |
 | **LAB03** | MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | - | 🟡 In Progress | - |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
