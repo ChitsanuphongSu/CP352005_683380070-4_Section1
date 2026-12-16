@@ -47,15 +47,16 @@ CP352005_683380070-4_Section1/
 ### 1. การบ้าน (Assignments)
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | W01-ASS01 · Personal Essay | PDF | 🟢 Completed | [อ่านเรียงความ](ASSIGNMENTS/ASS01/ASS01_683380070-4.pdf) |
-| **ASS02** | W01-ASS02 · Sample Topology & Observations | PDF, PKT | 🟢 Completed | [รายงาน](ASSIGNMENTS/ASS02/ASS02_683380070-4.pdf) · [Packet Tracer](ASSIGNMENTS/ASS02/ASS02_683380070-4.pkt) |
-| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
+| **ASS01** | Week01-ASS01: Course Introduction & Tools | PDF | 🟢 Completed | [อ่านเรียงความ](ASSIGNMENTS/ASS01/ASS01_683380070-4.pdf) |
+| **ASS02** | Week02-ASS02: Networking Today | PDF, PKT | 🟢 Completed | [รายงาน](ASSIGNMENTS/ASS02/ASS02_683380070-4.pdf) · [Packet Tracer](ASSIGNMENTS/ASS02/ASS02_683380070-4.pkt) |
+| **ASS03** | Week03-ASS03: Protocols and Models | - | 🟡 In Progress | - |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1 · Complete Lab-Focused Teaching Package | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab01/Lab01_683380070-4.pdf) · [Packet Tracer](LABORATORY/Lab01/Lab01_683380070-4.pkt) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | - |
+| **LAB01** | Lab 1: Complete Lab-Focused Teaching Package | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab01/Lab01_683380070-4.pdf) · [Packet Tracer](LABORATORY/Lab01/Lab01_683380070-4.pkt) |
+| **LAB02** | Lab 2: Secure & Scalable VLAN Design | PDF, PKT | 🟢 Completed | [รายงาน](LABORATORY/Lab02/Lab%202%20_%20Secure%20%26%20Scalable%20VLAN%20Design.pdf) · [Packet Tracer](LABORATORY/Lab02/Lab2_VLAN_Design.pkt) |
+| **LAB03** | MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | - | 🟡 In Progress | - |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
