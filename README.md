@@ -22,10 +22,13 @@ CP352005_683380070-4_Section1/
 │   ├── ASS01/
 │   │   ├── .gitkeep
 │   │   └── ASS01_683380070-4.pdf
-│   └── ASS02/
-│       ├── .gitkeep
-│       ├── ASS02_683380070-4.pdf
-│       └── ASS02_683380070-4.pkt
+│   ├── ASS02/
+│   │   ├── .gitkeep
+│   │   ├── ASS02_683380070-4.pdf
+│   │   └── ASS02_683380070-4.pkt
+│   └── ASS03/
+│       ├── ASS03_683380070-4.pdf
+│       └── ASS03_683380070-4.pkt
 ├── CERTIFICATE/
 │   └── .gitkeep
 ├── LABORATORY/
@@ -52,7 +55,7 @@ CP352005_683380070-4_Section1/
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Week01-ASS01: Course Introduction & Tools | PDF | 🟢 Completed | [อ่านเรียงความ](ASSIGNMENTS/ASS01/ASS01_683380070-4.pdf) |
 | **ASS02** | Week02-ASS02: Networking Today | PDF, PKT | 🟢 Completed | [รายงาน](ASSIGNMENTS/ASS02/ASS02_683380070-4.pdf) · [Packet Tracer](ASSIGNMENTS/ASS02/ASS02_683380070-4.pkt) |
-| **ASS03** | Week03-ASS03: Protocols and Models | - | 🟡 In Progress | - |
+| **ASS03** | Week03-ASS03: Protocols and Models | PDF, PKT | 🟢 Completed | [รายงาน](ASSIGNMENTS/ASS03/ASS03_683380070-4.pdf) · [Packet Tracer](ASSIGNMENTS/ASS03/ASS03_683380070-4.pkt) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
